@@ -1,0 +1,44 @@
+name: Documentation quality
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "checklist.md"
+      - "ai-search.md"
+      - "content-optimization.md"
+      - "structured-data.md"
+      - "measurement.md"
+      - "index.html"
+      - "index.md"
+      - "scripts/**"
+      - ".github/workflows/docs-quality.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "checklist.md"
+      - "ai-search.md"
+      - "content-optimization.md"
+      - "structured-data.md"
+      - "measurement.md"
+      - "index.html"
+      - "index.md"
+      - "scripts/**"
+      - ".github/workflows/docs-quality.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate documentation integrity
+        run: python scripts/validate_docs.py
