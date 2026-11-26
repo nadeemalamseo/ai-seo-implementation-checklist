@@ -51,10 +51,13 @@ It is designed for:
 - Answer important questions directly
 - Use descriptive headings
 - Provide supporting evidence where appropriate
-- Keep important information accessible to crawlers
+- Keep important information accessible to the relevant crawlers
+- Review platform-specific crawler controls and content-use preferences
 - Avoid hiding essential content behind unnecessary interactions
-- Review whether important facts are clearly stated
+- Review whether important facts are clearly stated and supported
 - Build topical depth instead of publishing disconnected articles
+- Avoid unsupported GEO shortcuts such as forced chunking, AI-only markup, or manufactured mentions
+- Measure each platform with its own documented reporting and clearly labelled observations
 
 ### 3. Content Optimization
 
@@ -158,6 +161,8 @@ Guidance for making website information accessible, understandable, clearly stru
 
 [Read the AI Search Implementation Guide](ai-search.md)
 
+The guide distinguishes documented Google Search requirements from platform-specific crawler controls, Bing AI citation reporting, ChatGPT Search access, and optional manual visibility sampling.
+
 ### Structured Data
 
 Guidance for selecting, implementing, validating, and maintaining structured data accurately.
@@ -187,6 +192,8 @@ Guidance for creating useful relationships between pages and improving website n
 Guidance for establishing baselines, monitoring search performance, evaluating changes, and separating observations from assumptions about causation.
 
 [Read the SEO Measurement & Monitoring Guide](measurement.md)
+
+Includes a separate approach for Google Search generative AI impressions, Bing AI Performance citations, referral/conversion measurement, and reproducible manual observations.
 
 ---
 
@@ -263,8 +270,18 @@ Always evaluate recommendations in the context of the actual website, its users,
 ## Project links
 
 - [Project landing page](https://nadeemalamseo.github.io/ai-seo-implementation-checklist/)
-- [v0.1.0 release](https://github.com/nadeemalamseo/ai-seo-implementation-checklist/releases/tag/v0.1.0)
-- [Download v0.1.0 ZIP](https://github.com/nadeemalamseo/ai-seo-implementation-checklist/archive/refs/tags/v0.1.0.zip)
+- [Download latest source ZIP from main](https://github.com/nadeemalamseo/ai-seo-implementation-checklist/archive/refs/heads/main.zip)
+- [Historical v0.1.0 release](https://github.com/nadeemalamseo/ai-seo-implementation-checklist/releases/tag/v0.1.0) (fixed snapshot; not the latest source)
+
+## Current platform references
+
+- [Google: Generative AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Google Search Console: Generative AI performance report](https://support.google.com/webmasters/answer/16984139)
+- [OpenAI: Crawler documentation](https://developers.openai.com/api/docs/bots)
+- [Bing: Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
+- [Bing: AI Performance report](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c)
+
+These references describe different products and metrics. Do not assume that a control or measurement from one platform applies to another.
 
 ## License
 
