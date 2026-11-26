@@ -158,6 +158,21 @@ A practical implementation checklist for technical SEO, AI search readiness, con
 - [ ] Build topical depth around meaningful user needs.
 - [ ] Keep factual information current.
 - [ ] Monitor how important information is represented across search experiences.
+- [ ] Distinguish documented platform requirements from optional content-format experiments.
+- [ ] Do not treat llms.txt, forced chunking, special AI-only schema, or manufactured mentions as universal Google ranking/citation requirements.
+- [ ] Record whether answer-first blocks, tables, FAQs, or summaries genuinely help the user's task rather than adding them as an AI trick.
+- [ ] Review whether content adds original experience, data, expertise, or useful analysis beyond common summaries.
+
+### Platform crawler and content controls
+
+- [ ] Identify each crawler by platform and documented purpose before changing robots.txt or firewall rules.
+- [ ] Distinguish Googlebot from Google-Extended; do not confuse model-training controls with Search crawling controls.
+- [ ] Distinguish OAI-SearchBot from GPTBot and ChatGPT-User; review each purpose separately.
+- [ ] Review Bingbot access and Bing's current webmaster guidance.
+- [ ] Check CDN, WAF, hosting, authentication, and rate limits as well as robots.txt.
+- [ ] Verify crawler identity with provider-documented methods; do not trust user-agent strings alone.
+- [ ] Record access decisions, business rationale, owner, date, and verification evidence.
+- [ ] Never rely on robots.txt to protect private or sensitive content.
 
 ---
 
@@ -180,6 +195,8 @@ A practical implementation checklist for technical SEO, AI search readiness, con
 - [ ] Review Breadcrumb markup where appropriate.
 - [ ] Test structured data after major template changes.
 - [ ] Monitor relevant search enhancements.
+- [ ] Do not add special schema solely to pursue AI citations; use markup only when accurate, applicable, and supported by the relevant platform.
+- [ ] Confirm schema does not contradict visible page content or represent hidden/unsupported claims.
 - [ ] Remove obsolete markup when page types change.
 
 ---
@@ -306,6 +323,10 @@ A practical implementation checklist for technical SEO, AI search readiness, con
 - [ ] Review important entity information.
 - [ ] Review analytics and Search Console configuration.
 - [ ] Document significant changes.
+- [ ] Review Google Search Generative AI performance report separately from standard Search performance when available.
+- [ ] Review Bing Webmaster Tools AI Performance separately from conventional search metrics when available.
+- [ ] Label manual AI answer checks as a sample with recorded prompts, dates, markets, platforms, and limitations.
+- [ ] Distinguish impressions, citations, clicks, sessions, leads, and conversions; do not combine them as interchangeable metrics.
 - [ ] Maintain a record of completed improvements.
 
 ---
@@ -366,3 +387,10 @@ Validate recommendations against current official documentation and the specific
 Created by **Nadeem Alam**, Digital Marketing & SEO Specialist.
 
 GitHub: [Nadeem Alam](https://github.com/nadeemalamseo)
+
+
+## AI Search Measurement Record
+
+For any manual or platform-specific AI visibility review, record the platform, surface, date/time zone, country, language, device, exact prompt where applicable, product/model version when disclosed, cited URL, citation versus mention, source evidence, sample size, selection method, and limitations.
+
+A single prompt test is not a representative visibility measurement. A citation is not a rank, click, conversion, or guarantee of future inclusion. See the [AI Search Implementation Guide](ai-search.md) and [Measurement Guide](measurement.md).
