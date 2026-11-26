@@ -64,3 +64,51 @@ Understand what to check and how to identify technical problems
 
 Desired outcome:
 Complete a practical technical SEO review
+
+
+---
+
+## 4. Add Original Value and Verify AI-Assisted Work
+
+For content intended to compete in modern search experiences, avoid publishing a lightly rewritten summary of information that is already widely available.
+
+Where the topic allows, add value through:
+
+- First-hand implementation experience and clearly described test conditions
+- Original data, analysis, examples, screenshots, or useful tools
+- Expert interpretation that explains why a recommendation applies
+- Clear sourcing for claims that readers may need to verify
+- Practical limitations, trade-offs, and cases where advice should not be followed
+- A distinct perspective that is relevant to the intended audience
+
+If generative AI assists with research, outlining, drafting, metadata, image alt text, or structured data, a responsible editor should verify factual claims, citations, calculations, names, dates, and technical instructions before publication. Do not assume generated references or claims are correct.
+
+Do not create many near-duplicate pages to target query variations or inferred AI query fan-outs. Create a separate page only when it serves a distinct user need and provides distinct value.
+
+## 5. Choose Structure for the Reader
+
+Use headings, short sections, lists, tables, examples, and concise summaries when they improve comprehension or navigation. There is no universal ideal word count or requirement to split every page into tiny chunks for AI systems.
+
+A direct answer near the relevant question can help readers quickly understand the point, but answer-first formatting is an editorial choice—not a guaranteed ranking or citation factor.
+
+## 6. Editorial Verification Record
+
+For substantial updates, record:
+
+- Intended audience and user task
+- Search intent and page purpose
+- Primary sources checked and access date
+- Original contribution or first-hand evidence
+- AI assistance used, if material to the workflow
+- Human fact-checker/editor
+- Claims, data, and examples verified
+- Known limitations and unresolved questions
+- Publication or update date
+- Post-publication verification plan
+
+### References
+
+- [Google Search guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
+- [Google: Helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- [Google: Optimizing for generative AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
