@@ -34,6 +34,8 @@ Improve the accessibility, clarity, structure, and usefulness of important infor
 
 [Read the AI Search Guide](ai-search.md)
 
+Includes platform-specific crawler controls, evidence-based measurement, and a review of unsupported GEO shortcuts.
+
 ### Structured Data
 
 Learn how to implement and maintain appropriate structured data based on page purpose and content.
@@ -64,6 +66,8 @@ Establish baselines, monitor meaningful changes, document updates, and evaluate 
 
 [Read the Measurement & Monitoring Guide](measurement.md)
 
+Includes Google Search AI impressions, Bing AI citation reporting, and reproducible manual observation methods.
+
 ## Recommended Implementation Order
 
 A practical sequence is:
@@ -76,6 +80,14 @@ A practical sequence is:
 6. Entity optimization
 7. Internal linking
 8. Measurement and monitoring
+
+## Current platform guidance
+
+- [Google generative AI Search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Google Search Console Generative AI performance report](https://support.google.com/webmasters/answer/16984139)
+- [OpenAI crawler documentation](https://developers.openai.com/api/docs/bots)
+- [Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
+- [Bing AI Performance report](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c)
 
 ## About This Resource
 
